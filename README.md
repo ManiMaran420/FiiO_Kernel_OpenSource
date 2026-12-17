@@ -1,4 +1,6 @@
 # FiiO_Kernel_OpenSource
+
+> **Archived reference source — not maintained firmware.** This tree is Linux 2.6.31.3. Upstream security maintenance ended long ago. Do not deploy it as a secure production kernel; use a supported kernel and validate hardware support. See [SECURITY.md](SECURITY.md).
 	Linux kernel release 2.6.xx <http://kernel.org/>
 
 These are the release notes for Linux version 2.6.  Read them carefully,
